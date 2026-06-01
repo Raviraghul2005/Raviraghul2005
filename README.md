@@ -126,7 +126,7 @@ I build scalable software solutions — from AI-powered bots and voice agents to
     <tr>
       <td><a href="https://www.linkedin.com/in/raviraghul-sivakumar-55bbbb2b5/">linkedin.com/in/raviraghul-sivakumar</a></td>
       <td><a href="https://github.com/Raviraghul2005">github.com/Raviraghul2005</a></td>
-      <td><a href="https://x.com/home">@Raviraghul</a></td>
+      <td><a href="https://x.com/home">https://x.com/RaviR_S</a></td>
       <td><a href="mailto:ravi.siva1064@gmail.com">ravi.siva1064@gmail.com</a></td>
     </tr>
   </tbody>
@@ -141,7 +141,7 @@ I build scalable software solutions — from AI-powered bots and voice agents to
 </div>
 
 
-> ❤︎ Fun Fact ⇒ **Code. Break. Fix. Repeat... That's the loop I live in.**
+> ❤︎ Fun Fact ⇒ **NARUTO IS THE BEST ANIME**
 
 <div align="left">
     <img src="https://komarev.com/ghpvc/?username=Raviraghul2005&color=EB5939&style=flat-square" alt="Profile Views Counter" />
