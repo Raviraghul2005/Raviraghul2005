@@ -31,14 +31,18 @@ I build scalable software solutions — from AI-powered bots and voice agents to
   <tr>
     <td align="center" width="20%"><b>Languages & Frameworks</b></td>
     <td width="80%">
+      <img src="https://img.shields.io/badge/C-252422?style=for-the-badge&logo=c&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/C++-252422?style=for-the-badge&logo=cplusplus&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/Java-252422?style=for-the-badge&logo=openjdk&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/HTML5-252422?style=for-the-badge&logo=html5&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/CSS3-252422?style=for-the-badge&logo=css3&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/CSS-252422?style=for-the-badge&logo=css3&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/JavaScript-252422?style=for-the-badge&logo=javascript&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/TypeScript-252422?style=for-the-badge&logo=typescript&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/Python-252422?style=for-the-badge&logo=python&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/React-252422?style=for-the-badge&logo=react&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Next.js-252422?style=for-the-badge&logo=next.js&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Node.js-252422?style=for-the-badge&logo=node.js&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/Python-252422?style=for-the-badge&logo=python&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/Express-252422?style=for-the-badge&logo=express&logoColor=eb5e29" />
     </td>
   </tr>
   <tr>
@@ -65,11 +69,10 @@ I build scalable software solutions — from AI-powered bots and voice agents to
     <td align="center" width="20%"><b>Databases & Backend</b></td>
     <td width="80%">
       <img src="https://img.shields.io/badge/MongoDB-252422?style=for-the-badge&logo=mongodb&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/PostgreSQL-252422?style=for-the-badge&logo=postgresql&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Firebase-252422?style=for-the-badge&logo=firebase&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Appwrite-252422?style=for-the-badge&logo=appwrite&logoColor=eb5e29" />
-     <img src="https://img.shields.io/badge/Directus-252422?logo=directus&logoColor=eb5e29&style=for-the-badge">
-     <img src="https://img.shields.io/badge/MySQL-252422?logo=mysql&logoColor=eb5e29&style=for-the-badge">
-     <img src="https://img.shields.io/badge/Supabase-252422?logo=supabase&logoColor=eb5e29&style=for-the-badge">
+      <img src="https://img.shields.io/badge/Supabase-252422?logo=supabase&logoColor=eb5e29&style=for-the-badge">
     </td>
   </tr>
   <tr>
@@ -77,10 +80,7 @@ I build scalable software solutions — from AI-powered bots and voice agents to
     <td width="80%">
       <img src="https://img.shields.io/badge/Figma-252422?style=for-the-badge&logo=figma&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Photoshop-252422?style=for-the-badge&logo=adobe-photoshop&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/Illustrator-252422?style=for-the-badge&logo=adobe-illustrator&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/After_Effects-252422?style=for-the-badge&logo=adobe-after-effects&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/Blender-252422?style=for-the-badge&logo=blender&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/Procreate-252422?style=for-the-badge&logoColor=eb5e29" />
     </td>
   </tr>
   <tr>
@@ -90,11 +90,26 @@ I build scalable software solutions — from AI-powered bots and voice agents to
       <img src="https://img.shields.io/badge/GitHub-252422?style=for-the-badge&logo=github&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Cursor-252422?logo=cursor&logoColor=eb5e29&style=for-the-badge">
       <img src="https://img.shields.io/badge/VS_Code-252422?style=for-the-badge&logo=visual-studio-code&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/Docker-252422?style=for-the-badge&logo=docker&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/Kubernetes-252422?style=for-the-badge&logo=kubernetes&logoColor=eb5e29" />
+      <img src="https://img.shields.io/badge/CodeRabbit-252422?style=for-the-badge&logo=coderabbit&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Vercel-252422?logo=vercel&logoColor=eb5e29&style=for-the-badge">
       <img src="https://img.shields.io/badge/Model%20Context%20Protocol-252422?logo=modelcontextprotocol&logoColor=eb5e29&style=for-the-badge">
       <img src="https://img.shields.io/badge/Postman-252422?style=for-the-badge&logo=postman&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/WordPress-252422?style=for-the-badge&logo=wordpress&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/Webflow-252422?style=for-the-badge&logo=webflow&logoColor=eb5e29" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><b>Analytics</b></td>
+    <td width="80%">
+      <img src="https://img.shields.io/badge/PostHog-252422?style=for-the-badge&logo=posthog&logoColor=eb5e29" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="20%"><b>Automation</b></td>
+    <td width="80%">
+      <img src="https://img.shields.io/badge/n8n-252422?style=for-the-badge&logo=n8n&logoColor=eb5e29" />
     </td>
   </tr>
 </table>
