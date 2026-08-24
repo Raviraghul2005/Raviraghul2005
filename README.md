@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="dark_mode.svg" alt="Raviraghul2005's GitHub profile" width="100%" />
+</div>
+
 <!--<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
 
 <!-- <style>
@@ -50,19 +54,6 @@ I build scalable software solutions — from AI-powered bots and voice agents to
     <td width="80%">
       <img src="https://img.shields.io/badge/Tailwind_CSS-252422?style=for-the-badge&logo=tailwind-css&logoColor=eb5e29" />
       <img src="https://img.shields.io/badge/GSAP-252422?style=for-the-badge&logo=greensock&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/Framer_Motion-252422?style=for-the-badge&logo=framer&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/Material_UI-252422?style=for-the-badge&logo=mui&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/shadcn%2Fui-252422?logo=shadcnui&logoColor=eb5e29&style=for-the-badge">
-      <img src="https://img.shields.io/badge/Mantine-252422?style=for-the-badge&logo=mantine&logoColor=eb5e29" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="20%"><b>State Management & Data Fetching</b></td>
-    <td width="80%">
-      <img src="https://img.shields.io/badge/Redux-252422?style=for-the-badge&logo=redux&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/TanStack_Query-252422?style=for-the-badge&logo=react-query&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/React_Hook_Form-252422?style=for-the-badge&logo=reacthookform&logoColor=eb5e29" />
-      <img src="https://img.shields.io/badge/React_Router-252422?style=for-the-badge&logo=react-router&logoColor=eb5e29" />
     </td>
   </tr>
   <tr>
