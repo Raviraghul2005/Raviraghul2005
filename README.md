@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="dark_mode.svg" alt="Raviraghul2005's GitHub profile" width="100%" />
-</div>
-
 <!--<link href="https://fonts.googleapis.com/css2?family=Advent+Pro:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
 
 <!-- <style>
@@ -15,11 +11,22 @@
   }
 </style> -->
 
+<table>
+  <tr>
+    <td width="280" align="center" valign="middle">
+      <img src="dark_mode.svg" alt="Raviraghul2005's GitHub profile" width="260" />
+    </td>
+    <td valign="middle">
+
 ## ☺︎ Hi, I'm Raviraghul...
 
 Software Engineering Student who builds... Developer who automates... The line between learning and creating? I blur it every day...
 
 I build scalable software solutions — from AI-powered bots and voice agents to full-stack web apps and DevOps pipelines. Python, Java, Node.js, Docker, whatever gets the job done right...
+
+  </td>
+  </tr>
+</table>
 
 ---
 
