@@ -32,7 +32,7 @@ I build scalable software solutions — from AI-powered bots and voice agents to
 
 ## ⚒︎ Currently Working On
 
-**• [CodePulse-Automation](https://github.com/Raviraghul2005/CodePulse-Automation)** - Building automation tools to streamline development workflows...
+**• [bill-pilot](https://github.com/Raviraghul2005/bill-pilot)** - Building a subscription tracker mobile app with Expo & React Native to manage recurring bills and surface spending insights...
 
 ---
 
