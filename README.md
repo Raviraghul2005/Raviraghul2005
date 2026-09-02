@@ -118,9 +118,9 @@ I build scalable software solutions — from AI-powered bots and voice agents to
 
 | | |
 |---|---|
-| **[Voice-Agent-Automation](https://github.com/Raviraghul2005/Voice-Agent---Automation)** | **[NyayBot](https://github.com/Raviraghul2005/nyaybot-web)** |
-| A voice-powered automation agent built with TypeScript for hands-free task execution and intelligent workflow control. | An AI-powered legal assistance chatbot with a full-stack web frontend and Python API backend. |
-| **[View Repo](https://github.com/Raviraghul2005/Voice-Agent---Automation)** | **[Web](https://github.com/Raviraghul2005/nyaybot-web)** · **[API](https://github.com/Raviraghul2005/nyaybot-api)** |
+| **[Voice-Agent-Automation](https://github.com/Raviraghul2005/Voice-Agent---Automation)** | **[Voice RAG](https://github.com/Raviraghul2005/rag)** |
+| A voice-powered automation agent built with TypeScript for hands-free task execution and intelligent workflow control. | A voice-enabled RAG pipeline that answers spoken questions with grounded, cited answers from a retrieved corpus — or an honest refusal. |
+| **[View Repo](https://github.com/Raviraghul2005/Voice-Agent---Automation)** | **[View Repo](https://github.com/Raviraghul2005/rag)** |
 
 ---
 
