@@ -32,7 +32,7 @@ I build scalable software solutions — from AI-powered bots and voice agents to
 
 ## ⚒︎ Currently Working On
 
-**• [bill-pilot](https://github.com/Raviraghul2005/bill-pilot)** - Building a subscription tracker mobile app with Expo & React Native to manage recurring bills and surface spending insights...
+**• [bragkit](https://github.com/Raviraghul2005/bragkit)** · **[Live](https://bragkit.vercel.app/)** - Building a zero-dependency kit of React components that look and move like real objects...
 
 ---
 
